@@ -1,0 +1,117 @@
+/* === GLOBAL BACKGROUND === */
+.animated-background {
+  background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+  background-size: 500% 500%;
+  animation: gradientBG 15s ease infinite;
+  height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+/* === BACKGROUND ANIMATION KEYFRAMES === */
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* === HEADINGS === */
+.form-heading {
+  color: #b3001b;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+/* ============================= */
+/* === STYLES FOR ShowSchool === */
+/* ============================= */
+
+.page-wrapper {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  box-sizing: border-box;
+}
+
+/* Flex row for title + button */
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* Table Styling */
+.school-table {
+  border-collapse: separate !important;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  background-color: white;
+}
+
+/* Round table corners */
+.school-table thead tr th:first-child {
+  border-top-left-radius: 12px;
+}
+.school-table thead tr th:last-child {
+  border-top-right-radius: 12px;
+}
+.school-table tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 12px;
+}
+.school-table tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 12px;
+}
+
+/* Button Hover */
+.btn-submit {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+.btn-submit:hover {
+  background-color: red;
+  box-shadow: 0 4px 12px rgba(196, 1, 1, 0.5);
+}
+
+/* ============================= */
+/* === STYLES FOR AddSchool ==== */
+/* ============================= */
+
+/* Wrapper for AddSchool form */
+.form-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  min-height: 100vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+/* The form card itself */
+.school-form {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 12px;
+  min-width: 320px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+/* Make button full-width */
+.submit-button {
+  width: 100%;
+}
